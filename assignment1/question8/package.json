@@ -1,0 +1,15 @@
+{
+  "name": "node-assignment",
+  "version": "1.0.0",
+  "description": "Node.js Assignment",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "test": "node test.js",
+    "start": "node server.js",
+    "hello": "echo Hello, Welcome to Node.js",
+    "info": "node info.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
